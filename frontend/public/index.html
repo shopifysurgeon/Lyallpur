@@ -1,181 +1,796 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="en">
-    <head>
-        <meta charset="utf-8" />
-        <meta name="viewport" content="width=device-width, initial-scale=1" />
-        <meta name="theme-color" content="#000000" />
-        <meta name="description" content="A product of emergent.sh" />
-        <link rel="preconnect" href="https://fonts.googleapis.com" />
-        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-        <link href="https://fonts.googleapis.com/css2?family=Inter:wght@600&display=swap" rel="stylesheet" />
-        <!--
-        manifest.json provides metadata used when your web app is installed on a
-        user's mobile device or desktop. See https://developers.google.com/web/fundamentals/web-app-manifest/
-        -->
-        <!--
-        Notice the use of %PUBLIC_URL% in the tags above.
-        It will be replaced with the URL of the `public` folder during the build.
-        Only files inside the `public` folder can be referenced from the HTML.
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Lyallpur Sweets - Best Sweet Shop in Banur, Punjab. Authentic 100% Pure Desi Ghee Sweets, Restaurant & Bakery since 1980.">
+    <meta name="keywords" content="sweets, indian sweets, restaurant, bakery, banur, punjab, lyallpur sweets, desi ghee sweets">
+    <title>Lyallpur Sweets - Best Sweet Shop in Banur, Punjab</title>
+    
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Lato:wght@300;400;500;600;700&family=Playfair+Display:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    
+    <!-- Styles -->
+    <link rel="stylesheet" href="styles.css">
+    
+    <!-- Favicon -->
+    <link rel="icon" type="image/png" href="https://lyallpursweets.co.in/images/logo-new.png">
+</head>
+<body>
+    <!-- Navbar -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="#home" class="logo">
+                <img src="https://lyallpursweets.co.in/images/logo-new.png" alt="Lyallpur Sweets Logo">
+            </a>
+            
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#menu">Menu</a></li>
+                <li><a href="#gallery">Gallery</a></li>
+                <li><a href="#reviews">Reviews</a></li>
+                <li><a href="#contact">Contact</a></li>
+                <li><a href="#bulk-order" class="btn-nav">Bulk Order</a></li>
+            </ul>
+            
+            <button class="mobile-menu-btn" id="mobileMenuBtn" aria-label="Toggle Menu">
+                <i class="fas fa-bars"></i>
+            </button>
+        </div>
+    </nav>
 
-        Unlike "/favicon.ico" or "favicon.ico", "%PUBLIC_URL%/favicon.ico" will
-        work correctly both with client-side routing and a non-root public URL.
-        Learn how to configure a non-root public URL by running `npm run build`.
-        -->
-        <title>Emergent | Fullstack App</title>
-        <script>window.addEventListener("error",function(e){if(e.error instanceof DOMException&&e.error.name==="DataCloneError"&&e.message&&e.message.includes("PerformanceServerTiming")){e.stopImmediatePropagation();e.preventDefault()}},true);</script>
-        <script src="https://assets.emergent.sh/scripts/emergent-main.js"></script>
-        <!--
-        These two scripts have been added for the Visual Edits, please do not edit or remove them
-        -->
-        <script>
-            // Only load visual edit scripts when inside an iframe
-            if (window.self !== window.top) {
-                // Load debug monitor script
-                var debugMonitorScript = document.createElement('script');
-                debugMonitorScript.src = 'https://assets.emergent.sh/scripts/debug-monitor.js';
-                document.head.appendChild(debugMonitorScript);
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+            <p class="hero-tagline">Est. 1980</p>
+            <h1>Lyallpur Sweets</h1>
+            <p class="hero-subtitle">Sweets | Restaurant | Bakery</p>
+            <p class="hero-description">Crafted with pure desi ghee and finest ingredients. Serving the authentic taste of Punjab since four decades.</p>
+            <div class="hero-buttons">
+                <a href="#menu" class="btn btn-primary">View Our Menu</a>
+                <a href="#bulk-order" class="btn btn-secondary">Bulk Order for Events</a>
+            </div>
+        </div>
+        <div class="scroll-indicator">
+            <i class="fas fa-chevron-down"></i>
+        </div>
+    </section>
 
-                // Configure Tailwind
-                window.tailwind = window.tailwind || {};
-                tailwind.config = {
-                    corePlugins: { preflight: false },
-                };
+    <!-- About Section -->
+    <section id="about" class="about section">
+        <div class="container">
+            <div class="about-grid">
+                <div class="about-image">
+                    <img src="https://images.pexels.com/photos/8887011/pexels-photo-8887011.jpeg?auto=compress&cs=tinysrgb&w=800" alt="Traditional Indian Sweets" loading="lazy">
+                    <div class="about-badge">
+                        <span class="badge-number">45+</span>
+                        <span class="badge-text">Years of Trust</span>
+                    </div>
+                </div>
+                <div class="about-content">
+                    <p class="section-label">Our Story</p>
+                    <h2>A Legacy of Taste & Tradition</h2>
+                    <div class="section-divider"></div>
+                    <p>Lyallpur Sweets was established in <strong>1980</strong> by S. Mehar Singh Ji, who came from Lahore District in Pakistan. The name "Lyallpur" honors the city now known as Faisalabad, carrying the sweetness of Lahore to Banur, Punjab.</p>
+                    <p>Today, the shop is run by his sons Devinder Singh and Sarbjeet Singh, continuing the family tradition of serving <strong>100% Pure Desi Ghee Sweets</strong> and eggless bakery products.</p>
+                    <p>Our sweets and namkeens are famous throughout Northern India for their delicious taste, quality, freshness, and refinement. Every ingredient is carefully selected to ensure our customers get nothing but the best.</p>
+                    
+                    <div class="about-features">
+                        <div class="feature">
+                            <div class="feature-icon"><i class="fas fa-award"></i></div>
+                            <div class="feature-text">
+                                <strong>100% Pure</strong>
+                                <span>Desi Ghee</span>
+                            </div>
+                        </div>
+                        <div class="feature">
+                            <div class="feature-icon"><i class="fas fa-leaf"></i></div>
+                            <div class="feature-text">
+                                <strong>Eggless</strong>
+                                <span>Bakery Items</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
 
-                // Load Tailwind CDN
-                var tailwindScript = document.createElement('script');
-                tailwindScript.src = 'https://cdn.tailwindcss.com';
-                document.head.appendChild(tailwindScript);
-            }
-        </script>
-    </head>
-    <body>
-        <noscript>You need to enable JavaScript to run this app.</noscript>
-        <div id="root"></div>
-        <!--
-      This HTML file is a template.
-      If you open it directly in the browser, you will see an empty page.
+    <!-- Stats Section -->
+    <section class="stats">
+        <div class="container">
+            <div class="stats-grid">
+                <div class="stat-item">
+                    <i class="fas fa-users"></i>
+                    <span class="stat-number" data-target="50000">0</span><span class="stat-plus">+</span>
+                    <span class="stat-label">Happy Customers</span>
+                </div>
+                <div class="stat-item">
+                    <i class="fas fa-calendar-alt"></i>
+                    <span class="stat-number" data-target="45">0</span><span class="stat-plus">+</span>
+                    <span class="stat-label">Years Experience</span>
+                </div>
+                <div class="stat-item">
+                    <i class="fas fa-utensils"></i>
+                    <span class="stat-number" data-target="200">0</span><span class="stat-plus">+</span>
+                    <span class="stat-label">Food Items</span>
+                </div>
+                <div class="stat-item">
+                    <i class="fas fa-thumbs-up"></i>
+                    <span class="stat-number" data-target="100">0</span><span class="stat-plus">%</span>
+                    <span class="stat-label">Satisfaction</span>
+                </div>
+            </div>
+        </div>
+    </section>
 
-      You can add webfonts, meta tags, or analytics to this file.
-      The build step will place the bundled scripts into the <body> tag.
+    <!-- Menu Section -->
+    <section id="menu" class="menu section">
+        <div class="container">
+            <div class="section-header">
+                <p class="section-label">Every Flavor Tells a Story</p>
+                <h2>Our Menu</h2>
+                <div class="section-divider"></div>
+            </div>
 
-      To begin the development, run `npm start` or `yarn start`.
-      To create a production bundle, use `npm run build` or `yarn build`.
-    -->
-        <a
-            id="emergent-badge"
-            target="_blank"
-            href="https://app.emergent.sh/?utm_source=emergent-badge"
-            style="
-                display: inline-flex !important;
-                box-sizing: border-box;
-                width: 178px;
-                height: 40px;
-                padding: 8px 12px 8px 12px;
-                align-items: center !important;
-                gap: 8px;
-                border-radius: 50px !important;
-                background: #000 !important;
-                position: fixed !important;
-                bottom: 16px;
-                right: 16px;
-                text-decoration: none;
-                font-family: -apple-system, BlinkMacSystemFont,
-                    &quot;Segoe UI&quot;, Roboto, Oxygen, Ubuntu, Cantarell,
-                    &quot;Open Sans&quot;, &quot;Helvetica Neue&quot;,
-                    sans-serif !important;
-                font-size: 12px !important;
-                z-index: 9999 !important;
-            "
-        >
-            <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16" fill="none">
-                <path d="M15.5702 8.13142C15.7729 8.0412 16.0007 8.18878 15.9892 8.4103C15.8374 11.3192 14.0965 14.0405 11.2531 15.3065C8.40964 16.5725 5.2224 16.0453 2.95912 14.2117C2.78676 14.072 2.82955 13.804 3.03219 13.7137L4.95677 12.8568C5.04866 12.8159 5.15446 12.823 5.24204 12.8725C6.73377 13.7153 8.59176 13.8649 10.2772 13.1145C11.9626 12.3641 13.0947 10.8833 13.4665 9.21075C13.4883 9.11256 13.5539 9.02918 13.6457 8.98827L15.5702 8.13142Z" fill="white"/>
-                <path fill-rule="evenodd" clip-rule="evenodd" d="M15.3066 4.74698L15.5067 5.19653C15.5759 5.35178 15.5061 5.53366 15.3508 5.60278L1.29992 11.8586C1.14467 11.9278 0.962794 11.8579 0.893675 11.7027L0.701732 11.2716L0.693457 11.2531C-1.10317 7.21778 0.711626 2.49007 4.74692 0.693443C8.78221 -1.10318 13.51 0.711693 15.3066 4.74698ZM2.82356 8.55367C2.63552 8.63739 2.41991 8.51617 2.40853 8.31065C2.28373 6.05724 3.53858 3.85787 5.72286 2.88536C7.90715 1.91286 10.3813 2.45199 11.9724 4.05256C12.1175 4.19854 12.0633 4.43988 11.8753 4.5236L2.82356 8.55367Z" fill="white"/>
-            </svg>
-            <p
-                style="
-                    color: #FFF !important;
-                    font-family: 'Inter', sans-serif !important;
-                    font-size: 13px !important;
-                    font-style: normal !important;
-                    font-weight: 600 !important;
-                    line-height: 20px !important;
-                    margin: 0 !important;
-                    white-space: nowrap !important;
-                "
-            >
-                Made with Emergent
-            </p>
-        </a>
-        <script>
-            !(function (t, e) {
-                var o, n, p, r;
-                e.__SV ||
-                    ((window.posthog = e),
-                    (e._i = []),
-                    (e.init = function (i, s, a) {
-                        function g(t, e) {
-                            var o = e.split(".");
-                            2 == o.length && ((t = t[o[0]]), (e = o[1])),
-                                (t[e] = function () {
-                                    t.push(
-                                        [e].concat(
-                                            Array.prototype.slice.call(
-                                                arguments,
-                                                0,
-                                            ),
-                                        ),
-                                    );
-                                });
-                        }
-                        ((p = t.createElement("script")).type =
-                            "text/javascript"),
-                            (p.crossOrigin = "anonymous"),
-                            (p.async = !0),
-                            (p.src =
-                                s.api_host.replace(
-                                    ".i.posthog.com",
-                                    "-assets.i.posthog.com",
-                                ) + "/static/array.js"),
-                            (r =
-                                t.getElementsByTagName(
-                                    "script",
-                                )[0]).parentNode.insertBefore(p, r);
-                        var u = e;
-                        for (
-                            void 0 !== a ? (u = e[a] = []) : (a = "posthog"),
-                                u.people = u.people || [],
-                                u.toString = function (t) {
-                                    var e = "posthog";
-                                    return (
-                                        "posthog" !== a && (e += "." + a),
-                                        t || (e += " (stub)"),
-                                        e
-                                    );
-                                },
-                                u.people.toString = function () {
-                                    return u.toString(1) + ".people (stub)";
-                                },
-                                o =
-                                    "init me ws ys ps bs capture je Di ks register register_once register_for_session unregister unregister_for_session Ps getFeatureFlag getFeatureFlagPayload isFeatureEnabled reloadFeatureFlags updateEarlyAccessFeatureEnrollment getEarlyAccessFeatures on onFeatureFlags onSurveysLoaded onSessionId getSurveys getActiveMatchingSurveys renderSurvey canRenderSurvey canRenderSurveyAsync identify setPersonProperties group resetGroups setPersonPropertiesForFlags resetPersonPropertiesForFlags setGroupPropertiesForFlags resetGroupPropertiesForFlags reset get_distinct_id getGroups get_session_id get_session_replay_url alias set_config startSessionRecording stopSessionRecording sessionRecordingStarted captureException loadToolbar get_property getSessionProperty Es $s createPersonProfile Is opt_in_capturing opt_out_capturing has_opted_in_capturing has_opted_out_capturing clear_opt_in_out_capturing Ss debug xs getPageViewId captureTraceFeedback captureTraceMetric".split(
-                                        " ",
-                                    ),
-                                n = 0;
-                            n < o.length;
-                            n++
-                        )
-                            g(u, o[n]);
-                        e._i.push([i, s, a]);
-                    }),
-                    (e.__SV = 1));
-            })(document, window.posthog || []);
-            posthog.init("phc_xAvL2Iq4tFmANRE7kzbKwaSqp1HJjN7x48s3vr0CMjs", {
-                api_host: "https://us.i.posthog.com",
-                person_profiles: "identified_only", // or 'always' to create profiles for anonymous users as well,
-                session_recording: {
-                    recordCrossOriginIframes: true,
-                    capturePerformance: false,
-                },
-            });
-        </script>
-    </body>
+            <!-- Menu Tabs -->
+            <div class="menu-tabs">
+                <button class="menu-tab active" data-category="sweets">Sweets</button>
+                <button class="menu-tab" data-category="snacks">Snacks & Chaat</button>
+                <button class="menu-tab" data-category="south-indian">South Indian</button>
+                <button class="menu-tab" data-category="main-course">Main Course</button>
+                <button class="menu-tab" data-category="beverages">Beverages</button>
+            </div>
+
+            <!-- Menu Items -->
+            <div class="menu-content">
+                <!-- Sweets -->
+                <div class="menu-category active" id="sweets">
+                    <div class="menu-grid">
+                        <div class="menu-item">
+                            <span class="bestseller-tag">Best Seller</span>
+                            <div class="menu-item-content">
+                                <h4>Gulab Jamun</h4>
+                                <p>Soft, spongy balls soaked in sugar syrup</p>
+                            </div>
+                            <span class="menu-price">₹40/pc</span>
+                        </div>
+                        <div class="menu-item">
+                            <div class="menu-item-content">
+                                <h4>Rasgulla</h4>
+                                <p>Light and spongy cottage cheese balls</p>
+                            </div>
+                            <span class="menu-price">₹35/pc</span>
+                        </div>
+                        <div class="menu-item">
+                            <span class="bestseller-tag">Best Seller</span>
+                            <div class="menu-item-content">
+                                <h4>Kaju Katli</h4>
+                                <p>Premium cashew fudge with silver foil</p>
+                            </div>
+                            <span class="menu-price">₹800/kg</span>
+                        </div>
+                        <div class="menu-item">
+                            <div class="menu-item-content">
+                                <h4>Besan Ladoo</h4>
+                                <p>Traditional gram flour ladoos with pure ghee</p>
+                            </div>
+                            <span class="menu-price">₹500/kg</span>
+                        </div>
+                        <div class="menu-item">
+                            <span class="bestseller-tag">Best Seller</span>
+                            <div class="menu-item-content">
+                                <h4>Motichoor Ladoo</h4>
+                                <p>Tiny sweet pearls of gram flour</p>
+                            </div>
+                            <span class="menu-price">₹450/kg</span>
+                        </div>
+                        <div class="menu-item">
+                            <div class="menu-item-content">
+                                <h4>Barfi Assorted</h4>
+                                <p>Mixed variety of premium barfis</p>
+                            </div>
+                            <span class="menu-price">₹600/kg</span>
+                        </div>
+                        <div class="menu-item">
+                            <div class="menu-item-content">
+                                <h4>Peda</h4>
+                                <p>Classic milk-based sweet</p>
+                            </div>
+                            <span class="menu-price">₹500/kg</span>
+                        </div>
+                        <div class="menu-item">
+                            <div class="menu-item-content">
+                                <h4>Jalebi</h4>
+                                <p>Crispy, syrup-soaked spirals</p>
+                            </div>
+                            <span class="menu-price">₹300/kg</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Snacks & Chaat -->
+                <div class="menu-category" id="snacks">
+                    <div class="menu-grid">
+                        <div class="menu-item">
+                            <span class="bestseller-tag">Best Seller</span>
+                            <div class="menu-item-content">
+                                <h4>Samosa</h4>
+                                <p>Crispy pastry with spiced potato filling</p>
+                            </div>
+                            <span class="menu-price">₹25/pc</span>
+                        </div>
+                        <div class="menu-item">
+                            <div class="menu-item-content">
+                                <h4>Kachori</h4>
+                                <p>Deep-fried snack with dal filling</p>
+                            </div>
+                            <span class="menu-price">₹30/pc</span>
+                        </div>
+                        <div class="menu-item">
+                            <div class="menu-item-content">
+                                <h4>Pav Bhaji</h4>
+                                <p>Buttery bread with spiced vegetable mash</p>
+                            </div>
+                            <span class="menu-price">₹80</span>
+                        </div>
+                        <div class="menu-item">
+                            <div class="menu-item-content">
+                                <h4>Gol Gappa</h4>
+                                <p>Crispy puris with tangy water</p>
+                            </div>
+                            <span class="menu-price">₹40/plate</span>
+                        </div>
+                        <div class="menu-item">
+                            <span class="bestseller-tag">Best Seller</span>
+                            <div class="menu-item-content">
+                                <h4>Aloo Tikki</h4>
+                                <p>Spiced potato patties with chutneys</p>
+                            </div>
+                            <span class="menu-price">₹50</span>
+                        </div>
+                        <div class="menu-item">
+                            <div class="menu-item-content">
+                                <h4>Papdi Chaat</h4>
+                                <p>Crispy wafers with yogurt and chutneys</p>
+                            </div>
+                            <span class="menu-price">₹60</span>
+                        </div>
+                        <div class="menu-item">
+                            <div class="menu-item-content">
+                                <h4>Dahi Bhalla</h4>
+                                <p>Soft lentil dumplings in yogurt</p>
+                            </div>
+                            <span class="menu-price">₹60</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- South Indian -->
+                <div class="menu-category" id="south-indian">
+                    <div class="menu-grid">
+                        <div class="menu-item">
+                            <span class="bestseller-tag">Best Seller</span>
+                            <div class="menu-item-content">
+                                <h4>Masala Dosa</h4>
+                                <p>Crispy crepe with potato filling</p>
+                            </div>
+                            <span class="menu-price">₹80</span>
+                        </div>
+                        <div class="menu-item">
+                            <div class="menu-item-content">
+                                <h4>Plain Dosa</h4>
+                                <p>Classic rice crepe</p>
+                            </div>
+                            <span class="menu-price">₹60</span>
+                        </div>
+                        <div class="menu-item">
+                            <div class="menu-item-content">
+                                <h4>Idli Sambhar</h4>
+                                <p>Steamed rice cakes with lentil soup</p>
+                            </div>
+                            <span class="menu-price">₹50</span>
+                        </div>
+                        <div class="menu-item">
+                            <div class="menu-item-content">
+                                <h4>Medu Vada</h4>
+                                <p>Crispy lentil doughnuts</p>
+                            </div>
+                            <span class="menu-price">₹40</span>
+                        </div>
+                        <div class="menu-item">
+                            <div class="menu-item-content">
+                                <h4>Uttapam</h4>
+                                <p>Thick pancake with vegetables</p>
+                            </div>
+                            <span class="menu-price">₹70</span>
+                        </div>
+                        <div class="menu-item">
+                            <span class="bestseller-tag">Best Seller</span>
+                            <div class="menu-item-content">
+                                <h4>Rava Dosa</h4>
+                                <p>Crispy semolina crepe</p>
+                            </div>
+                            <span class="menu-price">₹70</span>
+                        </div>
+                        <div class="menu-item">
+                            <div class="menu-item-content">
+                                <h4>Set Dosa</h4>
+                                <p>Soft, spongy mini dosas</p>
+                            </div>
+                            <span class="menu-price">₹60</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Main Course -->
+                <div class="menu-category" id="main-course">
+                    <div class="menu-grid">
+                        <div class="menu-item">
+                            <span class="bestseller-tag">Best Seller</span>
+                            <div class="menu-item-content">
+                                <h4>Paneer Butter Masala</h4>
+                                <p>Cottage cheese in rich tomato gravy</p>
+                            </div>
+                            <span class="menu-price">₹180</span>
+                        </div>
+                        <div class="menu-item">
+                            <div class="menu-item-content">
+                                <h4>Dal Makhani</h4>
+                                <p>Creamy black lentils</p>
+                            </div>
+                            <span class="menu-price">₹150</span>
+                        </div>
+                        <div class="menu-item">
+                            <span class="bestseller-tag">Best Seller</span>
+                            <div class="menu-item-content">
+                                <h4>Chole Bhature</h4>
+                                <p>Spiced chickpeas with fried bread</p>
+                            </div>
+                            <span class="menu-price">₹100</span>
+                        </div>
+                        <div class="menu-item">
+                            <div class="menu-item-content">
+                                <h4>Kadai Paneer</h4>
+                                <p>Paneer with bell peppers</p>
+                            </div>
+                            <span class="menu-price">₹180</span>
+                        </div>
+                        <div class="menu-item">
+                            <div class="menu-item-content">
+                                <h4>Mix Veg</h4>
+                                <p>Assorted vegetables in gravy</p>
+                            </div>
+                            <span class="menu-price">₹140</span>
+                        </div>
+                        <div class="menu-item">
+                            <div class="menu-item-content">
+                                <h4>Shahi Paneer</h4>
+                                <p>Royal paneer in cashew gravy</p>
+                            </div>
+                            <span class="menu-price">₹190</span>
+                        </div>
+                        <div class="menu-item">
+                            <div class="menu-item-content">
+                                <h4>Butter Naan</h4>
+                                <p>Soft bread brushed with butter</p>
+                            </div>
+                            <span class="menu-price">₹40</span>
+                        </div>
+                        <div class="menu-item">
+                            <div class="menu-item-content">
+                                <h4>Tandoori Roti</h4>
+                                <p>Whole wheat bread from tandoor</p>
+                            </div>
+                            <span class="menu-price">₹20</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Beverages -->
+                <div class="menu-category" id="beverages">
+                    <div class="menu-grid">
+                        <div class="menu-item">
+                            <span class="bestseller-tag">Best Seller</span>
+                            <div class="menu-item-content">
+                                <h4>Sweet Lassi</h4>
+                                <p>Creamy yogurt drink</p>
+                            </div>
+                            <span class="menu-price">₹50</span>
+                        </div>
+                        <div class="menu-item">
+                            <div class="menu-item-content">
+                                <h4>Mango Lassi</h4>
+                                <p>Mango flavored yogurt drink</p>
+                            </div>
+                            <span class="menu-price">₹70</span>
+                        </div>
+                        <div class="menu-item">
+                            <span class="bestseller-tag">Best Seller</span>
+                            <div class="menu-item-content">
+                                <h4>Badam Milk</h4>
+                                <p>Almond flavored milk</p>
+                            </div>
+                            <span class="menu-price">₹80</span>
+                        </div>
+                        <div class="menu-item">
+                            <div class="menu-item-content">
+                                <h4>Rabri</h4>
+                                <p>Thickened sweet milk dessert</p>
+                            </div>
+                            <span class="menu-price">₹90</span>
+                        </div>
+                        <div class="menu-item">
+                            <div class="menu-item-content">
+                                <h4>Cold Coffee</h4>
+                                <p>Chilled coffee with ice cream</p>
+                            </div>
+                            <span class="menu-price">₹60</span>
+                        </div>
+                        <div class="menu-item">
+                            <div class="menu-item-content">
+                                <h4>Fresh Lime Soda</h4>
+                                <p>Refreshing lime drink</p>
+                            </div>
+                            <span class="menu-price">₹40</span>
+                        </div>
+                        <div class="menu-item">
+                            <div class="menu-item-content">
+                                <h4>Masala Chai</h4>
+                                <p>Spiced Indian tea</p>
+                            </div>
+                            <span class="menu-price">₹20</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <p class="menu-note">* Prices may vary. For bulk orders, please contact us for special rates.</p>
+        </div>
+    </section>
+
+    <!-- Gallery Section -->
+    <section id="gallery" class="gallery section">
+        <div class="container">
+            <div class="section-header">
+                <p class="section-label">Where Every Flavor Tells a Story</p>
+                <h2>Photo Gallery</h2>
+                <div class="section-divider"></div>
+            </div>
+
+            <div class="gallery-grid">
+                <div class="gallery-item" data-index="0">
+                    <img src="https://lyallpursweets.co.in/images/project01-650x700.jpg" alt="Sweet Shop Gallery 1" loading="lazy">
+                </div>
+                <div class="gallery-item" data-index="1">
+                    <img src="https://lyallpursweets.co.in/images/project02-650x700.jpg" alt="Sweet Shop Gallery 2" loading="lazy">
+                </div>
+                <div class="gallery-item" data-index="2">
+                    <img src="https://lyallpursweets.co.in/images/project03-650x700.jpg" alt="Sweet Shop Gallery 3" loading="lazy">
+                </div>
+                <div class="gallery-item" data-index="3">
+                    <img src="https://lyallpursweets.co.in/images/project04-650x700.jpg" alt="Sweet Shop Gallery 4" loading="lazy">
+                </div>
+                <div class="gallery-item" data-index="4">
+                    <img src="https://lyallpursweets.co.in/images/project05-650x700.jpg" alt="Sweet Shop Gallery 5" loading="lazy">
+                </div>
+                <div class="gallery-item" data-index="5">
+                    <img src="https://lyallpursweets.co.in/images/project06-650x700.jpg" alt="Sweet Shop Gallery 6" loading="lazy">
+                </div>
+                <div class="gallery-item" data-index="6">
+                    <img src="https://lyallpursweets.co.in/images/project07-650x700.jpg" alt="Sweet Shop Gallery 7" loading="lazy">
+                </div>
+                <div class="gallery-item" data-index="7">
+                    <img src="https://lyallpursweets.co.in/images/project08-650x700.jpg" alt="Sweet Shop Gallery 8" loading="lazy">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Lightbox -->
+    <div class="lightbox" id="lightbox">
+        <button class="lightbox-close" aria-label="Close"><i class="fas fa-times"></i></button>
+        <button class="lightbox-prev" aria-label="Previous"><i class="fas fa-chevron-left"></i></button>
+        <button class="lightbox-next" aria-label="Next"><i class="fas fa-chevron-right"></i></button>
+        <img src="" alt="Gallery Image" class="lightbox-image">
+    </div>
+
+    <!-- Reviews Section -->
+    <section id="reviews" class="reviews section">
+        <div class="container">
+            <div class="section-header">
+                <p class="section-label">What Our Customers Say</p>
+                <h2>Reviews</h2>
+                <div class="section-divider"></div>
+            </div>
+
+            <div class="reviews-google-link">
+                <a href="https://www.google.com/maps/search/Lyallpur's+Banur+Punjab" target="_blank" rel="noopener noreferrer">
+                    <i class="fas fa-star"></i>
+                    <span>See all reviews on Google</span>
+                    <i class="fas fa-arrow-right"></i>
+                </a>
+            </div>
+
+            <div class="reviews-grid">
+                <div class="review-card">
+                    <div class="review-stars">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                    </div>
+                    <p class="review-text">"Best sweets in the region! The gulab jamun and barfi are absolutely divine. Been ordering from Lyallpur Sweets for all our family functions since 10 years."</p>
+                    <div class="review-author">
+                        <div class="author-avatar">RS</div>
+                        <div class="author-info">
+                            <strong>Rajinder Singh</strong>
+                            <span>Banur</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="review-card">
+                    <div class="review-stars">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                    </div>
+                    <p class="review-text">"Amazing quality and authentic taste! We ordered 50kg of ladoos for our wedding and everyone loved it. Highly recommend their bulk order service."</p>
+                    <div class="review-author">
+                        <div class="author-avatar">PS</div>
+                        <div class="author-info">
+                            <strong>Priya Sharma</strong>
+                            <span>Chandigarh</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="review-card">
+                    <div class="review-stars">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                    </div>
+                    <p class="review-text">"The South Indian food is as good as Chennai! Clean restaurant with great ambiance. The dosas are crispy and chutneys are fresh."</p>
+                    <div class="review-author">
+                        <div class="author-avatar">GK</div>
+                        <div class="author-info">
+                            <strong>Gurpreet Kaur</strong>
+                            <span>Mohali</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="review-card">
+                    <div class="review-stars">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                    </div>
+                    <p class="review-text">"100% pure desi ghee sweets - you can taste the difference. The milk badam and rabri are must-try items. Great service too!"</p>
+                    <div class="review-author">
+                        <div class="author-avatar">AV</div>
+                        <div class="author-info">
+                            <strong>Amit Verma</strong>
+                            <span>Zirakpur</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Bulk Order Section -->
+    <section id="bulk-order" class="bulk-order section">
+        <div class="container">
+            <div class="bulk-order-grid">
+                <div class="bulk-order-content">
+                    <p class="section-label">Celebrations Made Sweet</p>
+                    <h2>Bulk Orders for Your Special Occasions</h2>
+                    <div class="section-divider left"></div>
+                    
+                    <p>Planning a wedding, festival, corporate event, or family gathering? Let us make your celebrations sweeter with our premium quality sweets and snacks at special bulk rates.</p>
+
+                    <ul class="bulk-features">
+                        <li>
+                            <i class="fas fa-award"></i>
+                            <span>Special discounts on bulk orders</span>
+                        </li>
+                        <li>
+                            <i class="fas fa-calendar-check"></i>
+                            <span>Weddings, Festivals, Corporate Events</span>
+                        </li>
+                        <li>
+                            <i class="fas fa-gift"></i>
+                            <span>Custom packaging available</span>
+                        </li>
+                    </ul>
+
+                    <div class="bulk-contact-box">
+                        <p>For immediate assistance:</p>
+                        <a href="tel:01762507103">
+                            <i class="fas fa-phone-alt"></i>
+                            01762 507 103
+                        </a>
+                    </div>
+                </div>
+
+                <div class="bulk-order-form-container">
+                    <h3>Get a Quote</h3>
+                    <form id="bulkOrderForm" class="bulk-form">
+                        <div class="form-row">
+                            <input type="text" name="name" placeholder="Your Name *" required>
+                            <input type="tel" name="phone" placeholder="Phone Number *" required>
+                        </div>
+                        <input type="email" name="email" placeholder="Email (Optional)">
+                        <div class="form-row">
+                            <select name="event_type" required>
+                                <option value="">Event Type *</option>
+                                <option value="wedding">Wedding</option>
+                                <option value="engagement">Engagement</option>
+                                <option value="festival">Festival (Diwali, Holi, etc.)</option>
+                                <option value="corporate">Corporate Event</option>
+                                <option value="birthday">Birthday Party</option>
+                                <option value="religious">Religious Function</option>
+                                <option value="other">Other</option>
+                            </select>
+                            <input type="date" name="event_date" required>
+                        </div>
+                        <input type="text" name="quantity" placeholder="Estimated Quantity (e.g., 50kg sweets, 200 samosas) *" required>
+                        <textarea name="requirements" placeholder="Special Requirements or Items List (Optional)" rows="3"></textarea>
+                        <button type="submit" class="btn btn-primary btn-full">
+                            <i class="fas fa-paper-plane"></i>
+                            Submit Request
+                        </button>
+                    </form>
+                    <div id="formMessage" class="form-message"></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact section">
+        <div class="container">
+            <div class="section-header light">
+                <p class="section-label">Visit Us</p>
+                <h2>Contact & Location</h2>
+                <div class="section-divider light"></div>
+            </div>
+
+            <div class="contact-grid">
+                <div class="contact-info">
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <i class="fas fa-map-marker-alt"></i>
+                        </div>
+                        <div class="contact-text">
+                            <h4>Address</h4>
+                            <p>National Highway 64, near Bano mayai Mandir, Banur, Punjab 140601</p>
+                            <a href="https://www.google.com/maps/search/Lyallpur's+Banur+Punjab" target="_blank" rel="noopener noreferrer" class="directions-link">
+                                Get Directions <i class="fas fa-arrow-right"></i>
+                            </a>
+                        </div>
+                    </div>
+
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <i class="fas fa-phone-alt"></i>
+                        </div>
+                        <div class="contact-text">
+                            <h4>Phone</h4>
+                            <a href="tel:01762507103">01762 507 103</a>
+                        </div>
+                    </div>
+
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <i class="fas fa-envelope"></i>
+                        </div>
+                        <div class="contact-text">
+                            <h4>Email</h4>
+                            <a href="mailto:info@lyallpursweets.co.in">info@lyallpursweets.co.in</a>
+                        </div>
+                    </div>
+
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <i class="fas fa-clock"></i>
+                        </div>
+                        <div class="contact-text">
+                            <h4>Hours</h4>
+                            <p>Open 6am - 10pm</p>
+                            <span>Open all 7 days</span>
+                        </div>
+                    </div>
+
+                    <div class="social-links">
+                        <p>Follow us on social media</p>
+                        <div class="social-icons">
+                            <a href="https://facebook.com/lyallpursweets" target="_blank" rel="noopener noreferrer" aria-label="Facebook">
+                                <i class="fab fa-facebook-f"></i>
+                            </a>
+                            <a href="https://instagram.com/lyallpursweets" target="_blank" rel="noopener noreferrer" aria-label="Instagram">
+                                <i class="fab fa-instagram"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="contact-map">
+                    <iframe 
+                        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3436.0!2d76.78!3d30.57!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x390fb6a0a2f5f2c1%3A0x2c7e1c6f3f8a1b2c!2sLyallpur%20Sweets!5e0!3m2!1sen!2sin!4v1234567890"
+                        width="100%" 
+                        height="100%" 
+                        style="border:0;" 
+                        allowfullscreen="" 
+                        loading="lazy" 
+                        referrerpolicy="no-referrer-when-downgrade"
+                        title="Lyallpur Sweets Location">
+                    </iframe>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <img src="https://lyallpursweets.co.in/images/logo-new.png" alt="Lyallpur Sweets Logo">
+                    <p>Authentic Sweets & Dining Since 1980</p>
+                </div>
+                <div class="footer-links">
+                    <a href="#home">Home</a>
+                    <a href="#about">About</a>
+                    <a href="#menu">Menu</a>
+                    <a href="#gallery">Gallery</a>
+                    <a href="#reviews">Reviews</a>
+                    <a href="#contact">Contact</a>
+                </div>
+                <div class="footer-contact">
+                    <p>National Highway 64, near Bano mayai Mandir, Banur, Punjab 140601</p>
+                    <a href="tel:01762507103">01762 507 103</a>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 Lyallpur Sweets. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- WhatsApp Button -->
+    <a href="https://wa.me/911762507103?text=Hi! I would like to inquire about your sweets and services." 
+       class="whatsapp-btn" 
+       target="_blank" 
+       rel="noopener noreferrer"
+       aria-label="Chat on WhatsApp">
+        <i class="fab fa-whatsapp"></i>
+    </a>
+
+    <!-- Toast Notification -->
+    <div class="toast" id="toast">
+        <i class="fas fa-check-circle"></i>
+        <span id="toastMessage"></span>
+    </div>
+
+    <!-- Scripts -->
+    <script src="script.js"></script>
+</body>
 </html>
