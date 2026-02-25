@@ -1,0 +1,108 @@
+{
+  "project_name": "Lyallpur Sweets",
+  "identity": {
+    "brand_name": "Lyallpur Sweets",
+    "tagline": "Authentic Sweets & Dining Since 1980",
+    "theme": "Modern Heritage",
+    "tone": "Warm, Premium, Trustworthy, Nostalgic yet Modern",
+    "target_audience": "Local families, Event Planners, Food Lovers"
+  },
+  "colors": {
+    "palette": {
+      "primary": "#800020",
+      "primary_foreground": "#FFFFFF",
+      "secondary": "#D4AF37",
+      "secondary_foreground": "#2C2C2C",
+      "background": "#FFFDD0",
+      "background_alt": "#FAFAF9",
+      "text_main": "#2C2C2C",
+      "text_muted": "#5F5F5F",
+      "border": "#E5E5E5",
+      "success": "#10B981",
+      "error": "#EF4444"
+    },
+    "usage": {
+      "primary": "Buttons, Important Headings, Active States",
+      "secondary": "Borders, Icons, Highlights, 'Best Seller' tags",
+      "background": "Main page background (Cream)",
+      "background_alt": "Card backgrounds, Section alternates"
+    }
+  },
+  "typography": {
+    "font_family": {
+      "heading": "Playfair Display, serif",
+      "body": "Lato, sans-serif",
+      "accent": "Great Vibes, cursive"
+    },
+    "rules": {
+      "h1": "text-5xl md:text-7xl font-bold tracking-tight text-primary",
+      "h2": "text-3xl md:text-5xl font-semibold text-primary mb-8",
+      "h3": "text-xl md:text-2xl font-medium text-text_main",
+      "body": "text-base md:text-lg leading-relaxed text-text_muted",
+      "caption": "text-sm text-secondary font-bold uppercase tracking-widest"
+    }
+  },
+  "layout_strategies": {
+    "container": "max-w-7xl mx-auto px-4 sm:px-6 lg:px-8",
+    "section_spacing": "py-16 md:py-24",
+    "grid_system": "grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8",
+    "bento_grid": "grid grid-cols-1 md:grid-cols-4 gap-4 auto-rows-[300px]"
+  },
+  "components": {
+    "buttons": {
+      "primary": "bg-[#800020] text-white px-8 py-4 rounded-sm hover:bg-[#600018] transition-all duration-300 font-serif tracking-wide shadow-lg hover:shadow-xl hover:-translate-y-1 border border-[#D4AF37]",
+      "secondary": "bg-transparent text-[#800020] border-2 border-[#800020] px-8 py-4 rounded-sm hover:bg-[#800020] hover:text-white transition-all duration-300"
+    },
+    "cards": {
+      "menu_item": "bg-white p-6 rounded-lg shadow-md border border-gray-100 hover:border-[#D4AF37] transition-all duration-300 group",
+      "testimonial": "bg-[#FAFAF9] p-8 rounded-xl border-l-4 border-[#D4AF37] italic"
+    },
+    "navigation": {
+      "navbar": "fixed w-full z-50 bg-[#FFFDD0]/90 backdrop-blur-md border-b border-[#D4AF37]/20 shadow-sm",
+      "link": "text-[#2C2C2C] hover:text-[#800020] font-medium transition-colors font-serif"
+    }
+  },
+  "visual_enhancers": {
+    "shadows": "shadow-[0_4px_20px_-2px_rgba(0,0,0,0.1)]",
+    "radius": "rounded-lg",
+    "textures": "Subtle grain overlay on hero images",
+    "animations": {
+      "fade_in": "animate-in fade-in duration-700 slide-in-from-bottom-4",
+      "hover_lift": "hover:-translate-y-1 hover:shadow-lg transition-all duration-300"
+    }
+  },
+  "image_assets": {
+    "hero_bg": "https://images.unsplash.com/photo-1719512039766-ca2f92cad537?crop=entropy&cs=srgb&fm=jpg&q=85",
+    "about_legacy": "https://images.unsplash.com/photo-1766243417966-209522655b23?crop=entropy&cs=srgb&fm=jpg&q=85",
+    "categories": {
+      "sweets": "https://images.pexels.com/photos/8887011/pexels-photo-8887011.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "south_indian": "https://images.pexels.com/photos/12392915/pexels-photo-12392915.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "snacks": "https://images.pexels.com/photos/32161512/pexels-photo-32161512.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "chinese": "https://images.pexels.com/photos/28445589/pexels-photo-28445589.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "ambience": "https://images.pexels.com/photos/10148453/pexels-photo-10148453.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+    },
+    "testimonials": [
+      "https://images.unsplash.com/photo-1761933806608-87e8cae7c0fa?crop=entropy&cs=srgb&fm=jpg&q=85",
+      "https://images.unsplash.com/photo-1732382643189-1d566aec8704?crop=entropy&cs=srgb&fm=jpg&q=85"
+    ]
+  },
+  "instructions_to_main_agent": [
+    "Use 'Playfair Display' for all Headings (h1-h6) to convey heritage.",
+    "Use 'Lato' for all body text for readability.",
+    "Use the Gold color (#D4AF37) sparingly for borders, active states, and icons - do not overuse.",
+    "The primary Maroon (#800020) is strong - use it for CTAs and key text emphasis.",
+    "Implement a 'Bulk Order' floating action or distinct section.",
+    "Ensure the WhatsApp button is sticky on the bottom right.",
+    "Gallery should use a lightbox or simple grid.",
+    "Menu section should be categorized tabs (Sweets, Snacks, Lunch, Dinner).",
+    "Do NOT use pure black (#000000). Use #2C2C2C.",
+    "Ensure high contrast text on the Cream background."
+  ],
+  "universal_guidelines": [
+    "Do not make generic centered layouts. Use asymmetry where possible.",
+    "Create depth through layered design elements.",
+    "Every interaction needs micro-animations.",
+    "Use 2-3x more spacing than feels comfortable.",
+    "No generic 'AI assistant' emojis."
+  ]
+}
